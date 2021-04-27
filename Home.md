@@ -1,1 +1,1 @@
-Welcome to the fantasy wiki!
+[Retired ones](Retired)
