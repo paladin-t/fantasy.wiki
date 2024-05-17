@@ -2,6 +2,7 @@ These fantasy consoles/computers were on the main list, but now retired.
 
 FC | Language | Price & License | Platform (Editing; Playing) | Display
 ---- | ---- | ---- | ---- | ----
+[1Bit-Wonder](https://brastin3.itch.io/1bit-wonder) by Brastin | Instructions | [Free](https://brastin3.itch.io/1bit-wonder) | Windows, Linux | 225x125 (1.8:1)
 [G-eon](https://memorix101.itch.io/g-eon) by Memorix101 | JavaScript | [NYOP](https://memorix101.itch.io/g-eon) | Windows, Linux, Raspberry Pi | 640x480 (4:3)
 [Homegirl](https://poeticandroid.itch.io/homegirl) by poeticAndroid | Lua | [Free](https://github.com/poeticAndroid/homegirl/releases), [Pro](https://poeticandroid.itch.io/homegirl), [MIT](https://github.com/poeticAndroid/homegirl) ![GitHub stars](https://img.shields.io/github/stars/poeticAndroid/homegirl) | Windows, Linux, MacOS | Screen modes from 80x45 (16:9) to 640x480 (4:3), up to 256 colors from 12bit palette
 [NEKO8](https://egordorichev.itch.io/neko8) by Egor Dorichev | Lua, BASIC, ASM, MoonScript | [NYOP](https://egordorichev.itch.io/neko8), [?](https://github.com/egordorichev/neko8) | Windows, macOS, Linux, Android | 192x128 (3:2)
